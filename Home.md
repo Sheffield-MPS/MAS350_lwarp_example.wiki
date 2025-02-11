@@ -14,11 +14,11 @@ For more detailed info see the [lwarp documentation](http://mirror.ox.ac.uk/site
 The lwarp package is developed by Brian Dunn at [https://github.com/bdtc/lwarp](https://github.com/bdtc/lwarp).
 
 #### Here's an **example** of the results, using Chapter 1 of my MAS350 notes
-* Here's the usual [pdf file](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/MAS350/MAS350-converted.pdf)
-* Here's the [first page of the HTML version](https://nicfreeman1209.github.io/MAS350_lwarp_example/MAS350/out_html/Measure-Spaces-Measure.html#autosec-8), here's [a later page ](https://nicfreeman1209.github.io/MAS350_lwarp_example/MAS350/out_html/An-example-non-measurable-set.html#autosec-30) with plenty of cross-referencing, environments and formulae
-* [Here](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/screenshots/2.png) and [here](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/screenshots/3.png) you can see the HTML version interacting nicely with Firefox's accessibility tools.
-* Here's the [source code which generated them both](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/MAS350-converted.tex) - some extra bits at top, but its just a normal tex file!
-* Here is the whole [source folder](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350) . Only MAS350-converted.tex was created manually. 
+* Here's the usual [pdf file](https://raw.githubusercontent.com/Sheffield-MPS/MAS350_lwarp_example/master/MAS350/MAS350-converted.pdf)
+* Here's the [first page of the HTML version](https://sheffield-mps.github.io/MAS350_lwarp_example/MAS350/out_html/Measure-Spaces-Measure.html#autosec-8), here's [a later page ](https://sheffield-mps.github.io/MAS350_lwarp_example/MAS350/out_html/An-example-non-measurable-set.html#autosec-30) with plenty of cross-referencing, environments and formulae
+* [Here](https://raw.githubusercontent.com/Sheffield-MPS/MAS350_lwarp_example/master/screenshots/2.png) and [here](https://raw.githubusercontent.com/Sheffield-MPS/MAS350_lwarp_example/master/screenshots/3.png) you can see the HTML version interacting nicely with Firefox's accessibility tools.
+* Here's the [source code which generated them both](https://github.com/sheffield-mps/MAS350_lwarp_example/blob/master/MAS350/MAS350-converted.tex) - some extra bits at top, but its just a normal tex file!
+* Here is the whole [source folder](https://github.com/sheffield-mps/MAS350_lwarp_example/blob/master/MAS350) . Only MAS350-converted.tex was created manually. 
 
 ## Getting started
 
@@ -39,7 +39,7 @@ For other tex distributions, particularly those without console/package managers
 #### Testing lwarp with mathjax
 
 Instructions for texmaker users:
-1. Get the tutorial.tex file; you can type <code>texdoc -l lwarp_tutorial.txt</code> into the command line or retrieve it from [here](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki/tutorial.tex)
+1. Get the tutorial.tex file; you can type <code>texdoc -l lwarp_tutorial.txt</code> into the command line or retrieve it from [here](https://github.com/sheffield-mps/MAS350_lwarp_example/wiki/tutorial.tex)
 2. Open tutorial.tex in texmaker
 3. Find the commented out line mentioning mathjax, near the top, and uncomment it _(this lets you use mathjax for formulae, rather than svg/perl)_
 4. Build the tex file within texmaker as normal, to produce tutorial.pdf
@@ -97,7 +97,7 @@ Here's what I did run into (migrating two full courses in summer 2021, approx 35
 
 To increase the accessibility of HTML output:
 * You can add alt text to images with <code>\includegraphics[alt={Some text.}]{filename}</code>
-* I've made a [sans serif version](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/sans-serif-lwarp-sagebrush.css) of the lwarp sagebrush skin. To use it, download the file and set <code>\CSSFilename{sans-serif-lwarp-sagebrush.css}</code>,
+* I've made a [sans serif version](https://github.com/sheffield-mps/MAS350_lwarp_example/blob/master/MAS350/sans-serif-lwarp-sagebrush.css) of the lwarp sagebrush skin. To use it, download the file and set <code>\CSSFilename{sans-serif-lwarp-sagebrush.css}</code>,
 which is found just above <code>\begin{document}</code>
 
 
@@ -106,7 +106,7 @@ which is found just above <code>\begin{document}</code>
 Running <code>lwarpmk html</code> creates a tonne of extra files.
 For a short tex document, using one folder per document is enough is sufficient to preserve sanity.
 
-However, for additional sanity, you may wish to use [this Python script](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/_html_to_subfolder.py), 
+However, for additional sanity, you may wish to use [this Python script](https://github.com/sheffield-mps/MAS350_lwarp_example/blob/master/MAS350/_html_to_subfolder.py), 
 which runs lwarpmk and then moves/copies all necessary website files out of the working directory and into <code>./out_html/</code>.
 For multiple linked documents, I suggest creating a more sophisticated version of that script to match your own project.
 
